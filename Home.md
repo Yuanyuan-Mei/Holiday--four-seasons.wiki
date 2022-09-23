@@ -1,2 +1,4 @@
 Welcome to the Holiday--four-seasons wiki!
-[Holiday--four seasons](https://youtu.be/5a97qdbZTKU)
+This is a front-end web page with a native skeleton made of html, css and javasript.
+
+[See code](https://github.com/Yuanyuan-Mei/Holiday--four-seasons)
